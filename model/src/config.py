@@ -4,7 +4,7 @@ from pathlib import Path
 PROJECT_ROOT = Path(".")
 
 DEVICE = "mps"
-PRICE_BATCH_SIZE = 16
+PRICE_BATCH_SIZE = 32
 
 DATA_DIR = PROJECT_ROOT / "data"
 OUTPUT_DIR = PROJECT_ROOT / "outputs"
@@ -12,9 +12,9 @@ MODEL_DIR = PROJECT_ROOT / "models" / "price_classifier"
 
 MODEL_NAME = "cointegrated/rubert-tiny2"
 
-EPOCHS = 3
-MAX_LEN = 256
-LR = 2e-5
+EPOCHS = 4
+MAX_LEN = 384
+LR = 3e-5
 
 SEED = 42
 
